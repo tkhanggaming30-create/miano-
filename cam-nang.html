@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Cẩm Nang Chọn Đàn Piano Cơ &amp; Trắc Nghiệm Gợi Ý | MINANO PIANO</title>
+  <meta name="description" content="Trắc nghiệm chọn đàn piano cơ Nhật phù hợp trong 30 giây và cẩm nang so sánh Yamaha U1H/U2H/U3H, Yamaha vs Kawai, cách bảo quản đàn chống ẩm từ kỹ thuật viên MINANO PIANO." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: "#F8F5F0",
+            sand: "#EAE2D6",
+            ebony: "#1E1B18",
+            walnut: "#7D5A44",
+            champagne: "#C5A059",
+            champagneDark: "#A8843E"
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', "Georgia", "serif"],
+            sans: ['"Be Vietnam Pro"', "system-ui", "sans-serif"]
+          },
+          boxShadow: {
+            soft: "0 12px 32px -12px rgba(30, 27, 24, 0.08)",
+            card: "0 18px 40px -18px rgba(30, 27, 24, 0.14)"
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body { background-color: #F8F5F0; color: #1E1B18; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    .hairline-b { border-bottom: 1px solid rgba(30, 27, 24, 0.1); }
+    .hairline-t { border-top: 1px solid rgba(30, 27, 24, 0.1); }
+    .quiz-option.active {
+      background-color: #1E1B18;
+      color: #F8F5F0;
+      border-color: #1E1B18;
+    }
+    .quiz-option.active .quiz-sub {
+      color: #C5A059;
+    }
+    details summary::-webkit-details-marker { display: none; }
+  </style>
+</head>
+
+<body class="font-sans antialiased selection:bg-champagne/30 selection:text-ebony">
+
+  <!-- HEADER ĐỒNG BỘ TOÀN TRANG -->
+  <header class="sticky top-0 z-40 bg-ivory/95 backdrop-blur-md hairline-b">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="./index.html" class="flex items-center gap-3 group" aria-label="Quay về Trang chủ MINANO PIANO">
+        <div class="w-11 h-11 rounded-full border border-champagne/60 bg-ivory flex items-center justify-center group-hover:border-champagne transition">
+          <svg class="w-6 h-6 text-champagne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 17V7a3 3 0 0 1 3-3h4c2.5 0 3.5 2.5 5 4s4 1.5 4 4v5H4Z" />
+            <path d="M4 14h16M8 14v3M12 14v3M16 14v3M6 17v3M18 17v3" />
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <span class="block font-serif text-xl sm:text-2xl font-semibold tracking-wide text-ebony">MINANO PIANO</span>
+          <span class="block text-[10px] sm:text-[11px] uppercase tracking-[0.22em] text-walnut">Japanese Acoustic Craft</span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-ebony/85 whitespace-nowrap">
+        <a href="./index.html" class="hover:text-champagne transition">Trang Chủ</a>
+        <a href="./san-pham.html" class="hover:text-champagne transition">Kho Đàn Piano</a>
+        <a href="./cam-nang.html" class="text-walnut font-semibold border-b border-champagne pb-0.5">Cẩm Nang &amp; Tư Vấn</a>
+        <a href="./index.html#cau-chuyen" class="hover:text-champagne transition">Xưởng &amp; Kỹ Thuật</a>
+        <a href="./index.html#dich-vu" class="hover:text-champagne transition">Dịch Vụ</a>
+        <a href="./index.html#lien-he" class="hover:text-champagne transition">Liên Hệ</a>
+      </nav>
+
+      <a href="./index.html#dat-lich" class="px-4 sm:px-5 py-2.5 bg-ebony text-ivory text-xs sm:text-sm font-medium rounded-sm hover:bg-walnut transition">
+        Đặt Lịch Thử Đàn
+      </a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- =========================================================
+         1. TRẮC NGHIỆM CHỌN ĐÀN TRONG 30 GIÂY (PIANO FINDER QUIZ)
+    ========================================================== -->
+    <section class="bg-sand/65 py-12 lg:py-16 hairline-b">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-walnut">Công Cụ Gợi Ý Thông Minh</p>
+          <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-ebony mt-2">
+            Tìm Cây Đàn Phù Hợp Trong 30 Giây
+          </h1>
+          <p class="text-sm sm:text-base text-ebony/75 mt-3">
+            Chọn nhanh 3 tiêu chí bên dưới, hệ thống sẽ lọc ngay từ kho đàn sẵn có tại xưởng MINANO PIANO những mẫu khớp nhất với gia đình bạn.
+          </p>
+        </div>
+
+        <div class="bg-ivory p-6 sm:p-8 rounded-sm shadow-card border border-ebony/10 space-y-7">
+          <!-- Câu hỏi 1: Không gian & Người chơi -->
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-walnut mb-3">
+              1. Không gian đặt đàn &amp; Nhu cầu sử dụng của bạn?
+            </p>
+            <div class="grid sm:grid-cols-3 gap-3" data-quiz-group="size">
+              <button type="button" data-value="U1" class="quiz-option active text-left p-4 rounded-sm border border-ebony/15 hover:border-ebony transition">
+                <span class="block text-sm font-semibold">Phòng nhỏ / Căn hộ (10–18m²)</span>
+                <span class="quiz-sub block text-xs text-ebony/65 mt-1">Ưu tiên gọn gàng, âm vừa tai (Size U1)</span>
+              </button>
+              <button type="button" data-value="U2" class="quiz-option text-left p-4 rounded-sm border border-ebony/15 hover:border-ebony transition">
+                <span class="block text-sm font-semibold">Phòng khách vừa (18–25m²)</span>
+                <span class="quiz-sub block text-xs text-ebony/65 mt-1">Cân bằng độ gọn và độ dày âm (Size U2)</span>
+              </button>
+              <button type="button" data-value="U3" class="quiz-option text-left p-4 rounded-sm border border-ebony/15 hover:border-ebony transition">
+                <span class="block text-sm font-semibold">Phòng rộng / Học luyện thi</span>
+                <span class="quiz-sub block text-xs text-ebony/65 mt-1">Cần âm vang lớn, bass sâu (Size U3)</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Câu hỏi 2: Ngân sách -->
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-walnut mb-3">
+              2. Mức ngân sách gia đình dự kiến đầu tư?
+            </p>
+            <div class="grid sm:grid-cols-3 gap-3" data-quiz-group="budget">
+              <button type="button" data-value="low" class="quiz-option text-left p-4 rounded-sm border border-ebony/15 hover:border-ebony transition">
+                <span class="block text-sm font-semibold tabular-nums">Khoảng 25 – 40 triệu</span>
+                <span class="quiz-sub block text-xs text-ebony/65 mt-1">Tối ưu chi phí ban đầu</span>
+              </button>
+              <button type="button" data-value="mid" class="quiz-option active text-left p-4 rounded-sm border border-ebony/15 hover:border-ebony transition">
+                <span class="block text-sm font-semibold tabular-nums">Khoảng 30 – 50 triệu</span>
+                <span class="quiz-sub block text-xs text-ebony/65 mt-1">Phân khúc phổ biến, bền giá</span>
+              </button>
+              <button type="button" data-value="high" class="quiz-option text-left p-4 rounded-sm border border-ebony/15 hover:border-ebony transition">
+                <span class="block text-sm font-semibold tabular-nums">Khoảng 35 – 55 triệu</span>
+                <span class="quiz-sub block text-xs text-ebony/65 mt-1">Đầu tư lâu dài, bảo hành tới 10 năm</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Câu hỏi 3: Gu âm thanh -->
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-walnut mb-3">
+              3. Bạn yêu thích sắc thái âm thanh nào hơn?
+            </p>
+            <div class="grid sm:grid-cols-3 gap-3" data-quiz-group="brand">
+              <button type="button" data-value="Yamaha" class="quiz-option text-left p-4 rounded-sm border border-ebony/15 hover:border-ebony transition">
+                <span class="block text-sm font-semibold">Sáng vang, trong trẻo</span>
+                <span class="quiz-sub block text-xs text-ebony/65 mt-1">Đặc trưng dòng Yamaha</span>
+              </button>
+              <button type="button" data-value="Kawai" class="quiz-option text-left p-4 rounded-sm border border-ebony/15 hover:border-ebony transition">
+                <span class="block text-sm font-semibold">Trầm ấm, dày và êm dịu</span>
+                <span class="quiz-sub block text-xs text-ebony/65 mt-1">Đặc trưng dòng Kawai</span>
+              </button>
+              <button type="button" data-value="all" class="quiz-option active text-left p-4 rounded-sm border border-ebony/15 hover:border-ebony transition">
+                <span class="block text-sm font-semibold">Chưa rõ — Gợi ý cả hai</span>
+                <span class="quiz-sub block text-xs text-ebony/65 mt-1">So sánh để ghé xưởng nghe thử</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Kết quả gợi ý tự động -->
+          <div class="pt-6 hairline-t">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
+              <h2 class="font-serif text-2xl font-semibold text-ebony">
+                Gợi Ý Phù Hợp Nhất Dành Cho Bạn
+              </h2>
+              <a href="./san-pham.html" class="text-xs font-semibold uppercase tracking-wider text-walnut underline hover:text-ebony">
+                Xem toàn bộ 7 mẫu trong kho &rarr;
+              </a>
+            </div>
+
+            <div id="quiz-results" class="grid md:grid-cols-3 gap-5">
+              <!-- Đổ tự động từ data/products.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2. CẨM NANG KIẾN THỨC PIANO CƠ (BÀI VIẾT CHUẨN SEO)
+    ========================================================== -->
+    <section id="bai-viet" class="py-16 lg:py-24">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-12">
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-walnut">Chia Sẻ Từ Xưởng Kỹ Thuật</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-ebony mt-2">
+            Cẩm Nang Chọn Mua &amp; Bảo Quản Đàn Piano Cơ Nhật
+          </h2>
+          <p class="text-sm text-ebony/70 mt-2">
+            Những kinh nghiệm thực tế được đúc kết từ hơn 10 năm trực tiếp kiểm định, sửa chữa và lên dây đàn của kỹ thuật viên Đoàn Quốc Trưởng.
+          </p>
+        </div>
+
+        <div class="space-y-6">
+
+          <!-- BÀI VIẾT SEO 1 -->
+          <article class="bg-ivory rounded-sm border border-ebony/12 shadow-soft overflow-hidden">
+            <details open class="group">
+              <summary class="cursor-pointer p-6 sm:p-8 flex items-start justify-between gap-4 hover:bg-sand/30 transition">
+                <div>
+                  <span class="text-[11px] font-semibold uppercase tracking-widest text-walnut">Tư Vấn Kích Thước &bull; Phổ Biến Nhất</span>
+                  <h3 class="font-serif text-2xl font-semibold text-ebony mt-1.5">
+                    Nên Chọn Yamaha U1H, U2H Hay U3H Cho Bé Mới Học Và Gia Đình?
+                  </h3>
+                  <p class="text-sm text-ebony/70 mt-2">
+                    Khác biệt lớn nhất giữa 3 dòng U1, U2 và U3 nằm ở chiều cao thùng đàn (121cm – 127cm – 131cm), quyết định trực tiếp đến độ vang và sự vừa vặn trong phòng.
+                  </p>
+                </div>
+                <span class="shrink-0 w-9 h-9 rounded-full bg-sand flex items-center justify-center text-ebony font-semibold group-open:rotate-180 transition">
+                  &#9662;
+                </span>
+              </summary>
+
+              <div class="px-6 sm:px-8 pb-8 pt-2 hairline-t space-y-4 text-sm text-ebony/80 leading-relaxed">
+                <p>
+                  Nhiều phụ huynh khi mới tìm hiểu đàn piano cơ thường mặc định rằng <em>"đàn càng cao, càng đắt thì càng tốt"</em>. Thực tế tại xưởng kỹ thuật, việc chọn sai kích thước so với diện tích phòng lại dễ khiến người chơi bị mệt tai vì âm thanh bị dội.
+                </p>
+                <ul class="list-disc pl-5 space-y-2">
+                  <li><strong>Yamaha U1H / U1E (Cao ~121 cm):</strong> Thiết kế gọn gàng nhất, bảng cộng hưởng vừa phải nên âm thanh thoát ra gọn gàng, trong sáng. Đây là lựa chọn lý tưởng cho phòng ngủ hoặc căn hộ chung cư diện tích <strong>10 – 18m²</strong>.</li>
+                  <li><strong>Yamaha U2H (Cao ~127 cm):</strong> Nằm ở khoảng cân bằng giữa sự gọn gàng của U1 và nội lực của U3. Nếu phòng khách nhà bạn rộng khoảng <strong>18 – 25m²</strong>, dòng U2H mang lại tiếng bass dày hơn hẳn mà tổng thể không quá cao đồ sộ.</li>
+                  <li><strong>Yamaha U3H (Cao ~131 cm):</strong> Dòng Upright tiêu chuẩn biểu diễn với dây trầm dài và hộp cộng hưởng lớn. Tiếng đàn vang rộng, nội lực mạnh và độ ngân sâu — đặc biệt phù hợp với phòng rộng từ <strong>20m² trở lên</strong> hoặc học viên có định hướng học nghiêm túc, luyện thi lâu dài.</li>
+                </ul>
+                <p class="p-4 bg-sand/60 rounded-sm text-ebony">
+                  <strong>Lời khuyên thực tế:</strong> Nếu bé mới 6–10 tuổi và gia đình xác định đầu tư 1 cây đàn dùng xuyên suốt 10–15 năm trong phòng khách rộng, hãy ưu tiên <strong>U3H</strong> hoặc <strong>U2H</strong>. Nếu đặt đàn trong phòng ngủ nhỏ, <strong>U1H</strong> hoặc <strong>U1E</strong> sẽ cho cảm giác nghe dễ chịu nhất.
+                </p>
+              </div>
+            </details>
+          </article>
+
+          <!-- BÀI VIẾT SEO 2 -->
+          <article class="bg-ivory rounded-sm border border-ebony/12 shadow-soft overflow-hidden">
+            <details class="group">
+              <summary class="cursor-pointer p-6 sm:p-8 flex items-start justify-between gap-4 hover:bg-sand/30 transition">
+                <div>
+                  <span class="text-[11px] font-semibold uppercase tracking-widest text-walnut">So Sánh Thương Hiệu</span>
+                  <h3 class="font-serif text-2xl font-semibold text-ebony mt-1.5">
+                    Yamaha Hay Kawai: Chất Âm Và Cảm Giác Phím Nào Hợp Với Bạn?
+                  </h3>
+                  <p class="text-sm text-ebony/70 mt-2">
+                    Hai thương hiệu trụ cột của đàn piano cơ Nhật Bản mang hai cá tính âm nhạc rất rõ nét — hiểu đúng giúp bạn không bị phân vân khi đi thử đàn.
+                  </p>
+                </div>
+                <span class="shrink-0 w-9 h-9 rounded-full bg-sand flex items-center justify-center text-ebony font-semibold group-open:rotate-180 transition">
+                  &#9662;
+                </span>
+              </summary>
+
+              <div class="px-6 sm:px-8 pb-8 pt-2 hairline-t space-y-4 text-sm text-ebony/80 leading-relaxed">
+                <p>
+                  Cả Yamaha và Kawai nội địa Nhật đều có tuổi thọ khung gang và gỗ bảng cộng hưởng lên đến hàng chục năm nếu được bảo dưỡng đúng chuẩn. Sự khác biệt thực sự nằm ở <strong>gu thưởng thức âm thanh</strong> và <strong>độ đầm của phím</strong>:
+                </p>
+                <div class="grid sm:grid-cols-2 gap-4 pt-1">
+                  <div class="p-4 bg-sand/50 rounded-sm border border-ebony/10">
+                    <h4 class="font-serif text-lg font-semibold text-ebony">Đàn Piano Yamaha (U1E, U1H, U2H, U3H)</h4>
+                    <p class="mt-2">Chất âm <strong>sáng, rõ nét và thoát tiếng</strong>. Dải âm cao leng keng, sắc sảo, rất hợp với nhạc trẻ, đệm hát, nhạc phim hiện đại và các tác phẩm cần sự rõ ràng từng nốt. Phím đàn có độ nảy nhanh, dễ kiểm soát.</p>
+                  </div>
+                  <div class="p-4 bg-sand/50 rounded-sm border border-ebony/10">
+                    <h4 class="font-serif text-lg font-semibold text-ebony">Đàn Piano Kawai (BL51, KU3D, NS25)</h4>
+                    <p class="mt-2">Chất âm <strong>trầm ấm, dày và giàu chiều sâu</strong>, mang hơi hướng châu Âu. Phím đàn Kawai thường có cảm giác đầm tay hơn một chút — rất tốt để rèn lực ngón vững chắc ngay từ đầu, đặc biệt hợp nhạc cổ điển và trữ tình.</p>
+                  </div>
+                </div>
+                <p>
+                  <strong>Cách chọn chuẩn nhất:</strong> Đừng chỉ chọn qua lời khuyên trên mạng. Hãy đến xưởng chơi thử cùng một đoạn nhạc trên cả Yamaha U2H/U3H và Kawai BL51/NS25 trong khoảng 15 phút — đôi tai của bạn sẽ lập tức nhận ra cây đàn mình muốn gắn bó.
+                </p>
+              </div>
+            </details>
+          </article>
+
+          <!-- BÀI VIẾT SEO 3 -->
+          <article class="bg-ivory rounded-sm border border-ebony/12 shadow-soft overflow-hidden">
+            <details class="group">
+              <summary class="cursor-pointer p-6 sm:p-8 flex items-start justify-between gap-4 hover:bg-sand/30 transition">
+                <div>
+                  <span class="text-[11px] font-semibold uppercase tracking-widest text-walnut">Kỹ Thuật Bảo Quản</span>
+                  <h3 class="font-serif text-2xl font-semibold text-ebony mt-1.5">
+                    5 Nguyên Tắc Bảo Quản Đàn Piano Cơ Bền Đẹp Tại Khí Hậu Nóng Ẩm Việt Nam
+                  </h3>
+                  <p class="text-sm text-ebony/70 mt-2">
+                    Đàn piano cơ được chế tác chủ yếu từ gỗ và dạ lông cừu tự nhiên. Chỉ cần tuân thủ 5 thói quen đơn giản này, đàn sẽ luôn nhạy phím và giữ tiếng chuẩn suốt nhiều năm.
+                  </p>
+                </div>
+                <span class="shrink-0 w-9 h-9 rounded-full bg-sand flex items-center justify-center text-ebony font-semibold group-open:rotate-180 transition">
+                  &#9662;
+                </span>
+              </summary>
+
+              <div class="px-6 sm:px-8 pb-8 pt-2 hairline-t space-y-3 text-sm text-ebony/80 leading-relaxed">
+                <ol class="list-decimal pl-5 space-y-2.5">
+                  <li><strong>Tránh kê sát cửa sổ nắng gắt hoặc trực diện luồng gió máy lạnh:</strong> Nhiệt độ thay đổi đột ngột dễ làm co giãn gỗ bảng cộng hưởng và nhanh xuống dây. Nên kê lưng đàn cách tường khoảng 10–15cm để không khí lưu thông và âm thanh thoát đều.</li>
+                  <li><strong>Sử dụng ống sấy chống ẩm đúng cách vào mùa mưa:</strong> Độ ẩm cao là nguyên nhân số 1 gây kẹt phím ở đàn cơ. Hãy cắm ống sấy đàn định kỳ khi trời mưa ẩm kéo dài (không cần cắm liên tục 24/24 vào mùa khô nóng).</li>
+                  <li><strong>Định kỳ lên dây (Tuning) 6 – 12 tháng/lần:</strong> Ngay cả khi ít chơi, dây đàn chịu lực căng hàng chục tấn vẫn tự chùng nhẹ theo thời tiết. Lên dây đều đặn giúp tai bé cảm âm chuẩn xác ngay từ nhỏ.</li>
+                  <li><strong>Không đặt bình hoa tươi có nước lên nóc đàn:</strong> Nước vô tình đổ vào bên trong thùng đàn có thể làm rỉ dây đồng và hỏng đầu búa lông cừu, tốn nhiều chi phí khắc phục.</li>
+                  <li><strong>Dùng khăn phủ phím và đóng nắp nhẹ tay sau khi tập:</strong> Giúp ngăn bụi mịn lọt vào khe phím và bảo vệ lớp sơn bóng đen sang trọng luôn như mới.</li>
+                </ol>
+              </div>
+            </details>
+          </article>
+
+        </div>
+
+        <!-- Hộp mời tư vấn cuối trang -->
+        <div class="mt-14 bg-ebony text-ivory p-8 sm:p-10 rounded-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+          <div class="max-w-xl">
+            <p class="text-xs uppercase tracking-[0.2em] text-champagne font-semibold">Tư Vấn Trực Tiếp Từ Thợ Kỹ Thuật</p>
+            <h3 class="font-serif text-2xl sm:text-3xl font-semibold mt-2">
+              Vẫn Đang Phân Vân Giữa 2 Mẫu Đàn?
+            </h3>
+            <p class="text-sm text-ivory/75 mt-2 leading-relaxed">
+              Nhắn ngay diện tích phòng và ngân sách qua Zalo — anh Trưởng sẽ tư vấn khách quan và gửi video test âm thanh mộc trực tiếp từng cây đàn tại xưởng.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-3 shrink-0">
+            <a href="https://zalo.me/0703475705" target="_blank" rel="noopener noreferrer"
+              class="px-6 py-3.5 bg-champagne hover:bg-champagneDark text-ebony text-xs font-semibold uppercase tracking-wider rounded-sm transition">
+              Chat Zalo 0703.475.705
+            </a>
+            <a href="./index.html#dat-lich"
+              class="px-6 py-3.5 border border-ivory/30 hover:border-ivory text-ivory text-xs font-semibold uppercase tracking-wider rounded-sm transition">
+              Đặt Lịch Ghé Xưởng
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER GỌN ĐỒNG BỘ -->
+  <footer class="bg-ebony text-ivory/70 py-10 border-t border-ivory/10 text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p>&copy; <span id="current-year"></span> MINANO PIANO — Tổ 8/B2/23F Đường Bộ Đội An Điền, Vĩnh Lộc, TP.HCM</p>
+      <p class="tabular-nums">Hotline / Zalo: <a href="tel:0703475705" class="text-champagne font-semibold">0703.475.705</a></p>
+    </div>
+  </footer>
+
+  <script src="./data/products.js"></script>
+  <script>
+    const quizState = {
+      size: "U1",
+      budget: "mid",
+      brand: "all"
+    };
+
+    function scoreProduct(p) {
+      let score = 0;
+      const reasons = [];
+
+      // Điểm kích thước
+      if (p.sizeGroup === quizState.size) {
+        score += 40;
+        reasons.push(`Khớp không gian ${p.sizeGroup}`);
+      } else {
+        score += 10;
+      }
+
+      // Điểm ngân sách
+      if (quizState.budget === "low" && p.priceMin <= 30) {
+        score += 35;
+        reasons.push("Tối ưu ngân sách 25–40tr");
+      } else if (quizState.budget === "mid" && p.priceMin <= 35 && p.priceMax >= 40) {
+        score += 35;
+        reasons.push("Vừa tầm 30–50tr");
+      } else if (quizState.budget === "high" && p.priceMax >= 50) {
+        score += 35;
+        reasons.push("Đầu tư bền bỉ lâu dài");
+      }
+
+      // Điểm chất âm / thương hiệu
+      if (quizState.brand === "all") {
+        score += 20;
+      } else if (p.brand === quizState.brand) {
+        score += 30;
+        reasons.push(`Đúng chất âm ${p.brand}`);
+      }
+
+      return { ...p, score, matchReason: reasons[0] || "Đáng trải nghiệm tại xưởng" };
+    }
+
+    function renderQuizResults() {
+      const ranked = PIANO_PRODUCTS
+        .map(scoreProduct)
+        .sort((a, b) => b.score - a.score)
+        .slice(0, 3);
+
+      const container = document.getElementById("quiz-results");
+      container.innerHTML = ranked.map((p, index) => `
+        <article class="bg-sand/45 p-5 rounded-sm border ${index === 0 ? "border-champagne bg-sand/70" : "border-ebony/12"} flex flex-col justify-between space-y-4">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[10px] font-semibold uppercase tracking-widest px-2 py-0.5 rounded-sm ${index === 0 ? "bg-champagne text-ebony" : "bg-ebony/10 text-walnut"}">
+                ${index === 0 ? "Phù hợp số 1" : p.matchReason}
+              </span>
+              <span class="text-[11px] text-ebony/60 tabular-nums">~${p.heightCm} cm</span>
+            </div>
+            <h3 class="font-serif text-xl font-semibold text-ebony mt-2.5">${p.name}</h3>
+            <p class="text-sm font-semibold text-walnut mt-1 tabular-nums">${p.priceDisplay}</p>
+            <p class="text-xs text-ebony/75 mt-2 leading-relaxed">${p.idealFor}</p>
+          </div>
+
+          <div class="pt-3 hairline-t flex items-center justify-between gap-2">
+            <span class="text-[11px] text-ebony/65">BH ${p.warranty}</span>
+            <a href="./san-pham.html" class="text-xs font-semibold text-ebony underline hover:text-walnut">
+              Xem thông số &rarr;
+            </a>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      document.getElementById("current-year").textContent = new Date().getFullYear();
+
+      document.querySelectorAll("[data-quiz-group]").forEach((groupEl) => {
+        const key = groupEl.dataset.quizGroup;
+        groupEl.querySelectorAll(".quiz-option").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            groupEl.querySelectorAll(".quiz-option").forEach((b) => b.classList.remove("active"));
+            btn.classList.add("active");
+            quizState[key] = btn.dataset.value;
+            renderQuizResults();
+          });
+        });
+      });
+
+      renderQuizResults();
+    });
+  </script>
+</body>
+</html>
